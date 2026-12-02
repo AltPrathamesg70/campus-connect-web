@@ -1,0 +1,470 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Events — CampusConnect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-violet': '#6D5EF8',
+        'success': '#10B981',
+        'on-success': '#052E22',
+        'success-container': '#ECFDF5',
+        'on-success-container': '#065F46',
+        'danger': '#F97360',
+        'on-danger': '#450E07',
+        'danger-container': '#FFF1EE',
+        'on-danger-container': '#9A2B1D',
+        'light-primary': '#5442DE',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6D5EF8',
+        'light-on-primary-container': '#FFFFFF',
+        'light-primary-soft': '#EEF2FF',
+        'light-on-primary-soft': '#3730A3',
+        'light-secondary': '#475569',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F1F5F9',
+        'light-on-secondary-container': '#1E293B',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#111827',
+        'light-surface': '#F8FAFC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface': '#111827',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#E2E8F0',
+        'dark-primary': '#C5C0FF',
+        'dark-on-primary': '#2600A1',
+        'dark-primary-container': '#6D5EF8',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-primary-soft': '#2D2767',
+        'dark-on-primary-soft': '#E4DFFF',
+        'dark-secondary': '#CBD5E1',
+        'dark-on-secondary': '#1E293B',
+        'dark-secondary-container': '#334155',
+        'dark-on-secondary-container': '#F1F5F9',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0F172A',
+        'dark-surface-container-lowest': '#1E293B',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#334155',
+        'dark-surface-container-high': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '8px',
+        'sm': '16px',
+        'md': '24px',
+        'lg': '32px',
+        'xl': '48px',
+        'page-x': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Radio Canada Big"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&amp;family=Radio+Canada+Big:wght@400;500;600;700&amp;family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Top Navigation Bar (Shared Shell) -->
+    <header class="sticky top-0 z-30 w-full bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-x h-16 flex items-center justify-between gap-sm">
+        <a href="ExploreEvents.html" class="flex items-center gap-xs shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <span class="w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">hub</span>
+          </span>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">CampusConnect</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-xs">
+          <a href="ExploreEvents.html" aria-current="page" class="px-sm py-2 rounded bg-light-primary-soft text-light-on-primary-soft font-body text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Explore Events</span>
+          </a>
+          <a href="../my-registrations/MyRegistrations.html" class="px-sm py-2 rounded text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low font-body text-label-lg transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">My Registrations</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-xs">
+          <!-- COMPONENT: chip-with-icon -->
+          <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-xs pl-1.5 pr-3 py-1.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface">
+            <span class="w-7 h-7 rounded-full bg-light-primary-soft text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            </span>
+            <span data-design-text-token="label-md" class="hidden sm:inline font-body text-label-md text-light-on-surface">student1@campus.edu</span>
+          </div>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change" onclick="document.getElementById(&#39;mobile-nav&#39;).classList.toggle(&#39;hidden&#39;)">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile Navigation" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-page-x py-xs flex flex-col gap-xs">
+        <a href="ExploreEvents.html" aria-current="page" class="px-sm py-2 rounded bg-light-primary-soft text-light-on-primary-soft font-body text-label-lg">Explore Events</a>
+        <a href="../my-registrations/MyRegistrations.html" class="px-sm py-2 rounded text-light-on-surface-variant font-body text-label-lg">My Registrations</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 w-full max-w-7xl mx-auto px-page-x py-lg flex flex-col gap-lg">
+      <!-- Page Header & Controls -->
+      <section class="flex flex-col gap-md">
+        <div class="flex flex-col gap-xs max-w-2xl">
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+            Find your next campus experience.
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            Discover hands-on workshops, evening build nights, and student-led tech meetups happening across campus.
+          </p>
+        </div>
+
+        <!-- Search & Category Filter Row -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-sm">
+          <!-- COMPONENT: searchbar-standard -->
+          <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center w-full md:max-w-md" onsubmit="event.preventDefault()">
+            <span class="material-symbols-outlined absolute left-3 text-light-outline pointer-events-none" aria-hidden="true">search</span>
+            <input id="event-search" type="search" aria-label="Search events" placeholder="Search events..." class="w-full pl-10 pr-sm py-2.5 rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface placeholder:text-light-outline focus:outline-none focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-soft transition-colors duration-state-change ease-state-change">
+          </form>
+
+          <!-- Category Filter Chips -->
+          <div role="group" aria-label="Filter events by category" class="flex flex-wrap items-center gap-xs">
+            <!-- COMPONENT: chip-filter-active -->
+            <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" type="button" data-category="All" aria-pressed="true" class="filter-chip inline-flex items-center px-sm py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-body text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">All</span>
+            </button>
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" data-category="AI" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">AI</span>
+            </button>
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" data-category="Robotics" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Robotics</span>
+            </button>
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" type="button" data-category="Open Source" aria-pressed="false" class="filter-chip inline-flex items-center px-sm py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">Open Source</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Event Cards Grid (3 columns on desktop) -->
+      <section aria-label="Upcoming campus events">
+        <div id="events-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-md items-stretch">
+          <!-- Card 1: AI Build Night -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="AI" data-title="AI Build Night" class="event-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col justify-between hover:border-light-primary-container transition-colors duration-state-change ease-state-change">
+            <div class="h-44 bg-light-primary-soft overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPuIloXy0o2Wmoc7cIkPqiV4ozdCRTRqtZPDt5Ar5Uzwfquyf8NvKsCSid9XxbppNsgezy-_hpMNt21g7jm4JOZBHNJ4WBdXu1IBlmYCBUYVWPdoHeJi4YdglQ5XORIIkBEvYV_R9RpRPiG_zKsfyY3kRml_zqH0j8p9Qd6wxtf4DyG8z_-IhCbWULC0ZMovMHBpKZaAG6LEtZdewATKDd9lehsy1eWqhSbtPawjSq67EJmNZcdOwqb6Edux46" alt="Students collaborating at AI Build Night" class="w-full h-full object-cover">
+            </div>
+            <div class="p-md flex flex-col gap-sm flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between gap-xs">
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary-soft text-light-on-primary-soft font-body text-label-md">
+                    <span data-design-text-token="label-md">AI</span>
+                  </span>
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md tabular-nums">
+                    <span data-design-text-token="label-md">8 seats left</span>
+                  </span>
+                </div>
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">AI Build Night</h2>
+                <div class="flex flex-col gap-1 text-body-md text-light-on-surface-variant">
+                  <p class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-outline" aria-hidden="true">calendar_today</span>
+                    <span data-design-text-token="body-md">Apr 12, 2025</span>
+                  </p>
+                  <p class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-outline" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="body-md">Main Seminar Hall</span>
+                  </p>
+                </div>
+              </div>
+              <footer class="pt-xs">
+                <a href="../event-details/EventDetails.html" class="w-full inline-flex items-center justify-center gap-xs px-sm py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:bg-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">View Details →</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 2: Autonomous Robotics Lab -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Robotics" data-title="Autonomous Robotics Lab" class="event-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col justify-between hover:border-light-primary-container transition-colors duration-state-change ease-state-change">
+            <div class="h-44 bg-light-primary-soft overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC852WHFXBVClB1zuTuFgn0jD8QJN-ljBqHFVTJAFUXL1AYSqWt1_YLfmC2Lm_jSBfNLv6-l5uoqAN1NX9KB9fcSjZwc5cvU-r4UJRDxRv2m_MjE-npnwJG1mGpWFrFWVVM48wsuOIdxatHztLCCHwBYKEgHUNljk_y03A0Wc7COxTiMFmT0wDZAsgxJR2BHXSM47-6n4plPUmi_QBUVivHbU-HMbRoOCKH2cA-pJ3GVsW6bybfGWnCwuXUNe4" alt="Articulated robotic arm on an engineering workbench" class="w-full h-full object-cover">
+            </div>
+            <div class="p-md flex flex-col gap-sm flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between gap-xs">
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary-soft text-light-on-primary-soft font-body text-label-md">
+                    <span data-design-text-token="label-md">Robotics</span>
+                  </span>
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md tabular-nums">
+                    <span data-design-text-token="label-md">14 seats left</span>
+                  </span>
+                </div>
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Autonomous Robotics Lab</h2>
+                <div class="flex flex-col gap-1 text-body-md text-light-on-surface-variant">
+                  <p class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-outline" aria-hidden="true">calendar_today</span>
+                    <span data-design-text-token="body-md">Apr 15, 2025</span>
+                  </p>
+                  <p class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-outline" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="body-md">Engineering Annex 204</span>
+                  </p>
+                </div>
+              </div>
+              <footer class="pt-xs">
+                <a href="../event-details/EventDetails.html" class="w-full inline-flex items-center justify-center gap-xs px-sm py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:bg-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">View Details →</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 3: Open Source Sprint Weekend -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Open Source" data-title="Open Source Sprint Weekend" class="event-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col justify-between hover:border-light-primary-container transition-colors duration-state-change ease-state-change">
+            <div class="h-44 bg-light-primary-soft overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAlcw0uMYY20A6JGh2Cl7gI9Ekk_eUVFSGvPE3zuhq-KkDCMM09uHkXOiGjVQjhT28KQSKbtljUmykm2M6S2PSmDweoccYTi_eUFZjY4gO_a3ULuohnt6X8QmBlKTnaS1zsKXr4clDuEiIhnHXAB73WmbD7osMgW7go423XWOyaMrWSWCQ6bd31b7R9IKkWNz8boIiSsj4x9IGfbYB19dlYn4kxOcS-nSSVznD2rIC3_uBUVbQ6jtQbD9Ab5g" alt="Collaborative open source workstations" class="w-full h-full object-cover">
+            </div>
+            <div class="p-md flex flex-col gap-sm flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between gap-xs">
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary-soft text-light-on-primary-soft font-body text-label-md">
+                    <span data-design-text-token="label-md">Open Source</span>
+                  </span>
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-danger-container text-on-danger-container font-body text-label-md tabular-nums">
+                    <span data-design-text-token="label-md">3 seats left</span>
+                  </span>
+                </div>
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Open Source Sprint Weekend</h2>
+                <div class="flex flex-col gap-1 text-body-md text-light-on-surface-variant">
+                  <p class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-outline" aria-hidden="true">calendar_today</span>
+                    <span data-design-text-token="body-md">Apr 19, 2025</span>
+                  </p>
+                  <p class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-outline" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="body-md">Innovation Commons</span>
+                  </p>
+                </div>
+              </div>
+              <footer class="pt-xs">
+                <a href="../event-details/EventDetails.html" class="w-full inline-flex items-center justify-center gap-xs px-sm py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:bg-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">View Details →</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 4: Campus ML Systems Meetup -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="AI" data-title="Campus ML Systems Meetup" class="event-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col justify-between hover:border-light-primary-container transition-colors duration-state-change ease-state-change">
+            <div class="h-44 bg-light-primary-soft overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfy9mW_74PWS6Kp1OzKaXaEUKB4ZWQWVbGVGZtua-7Eo6fMP5jniuv3sI2wOZDzlsuI3CjcNB-ImjaJzby4yDO8E4u_vpRxXVrPmzn4oM0AF-mpGd9NLrgeX7n1Vf0iGLVNuDEKUMcTdISurBpvb0BCsj_D3pHfao47jmEkQlsmZN0g3TTBSInMwG66bxhfmCsmVxyB5f-RB88NDcf0pRlearKjfy4tN94ITOuvnTtF3glpIYDlPT66cjJ" alt="Data flow diagrams and modular server blocks" class="w-full h-full object-cover">
+            </div>
+            <div class="p-md flex flex-col gap-sm flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between gap-xs">
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary-soft text-light-on-primary-soft font-body text-label-md">
+                    <span data-design-text-token="label-md">AI</span>
+                  </span>
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md tabular-nums">
+                    <span data-design-text-token="label-md">21 seats left</span>
+                  </span>
+                </div>
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Campus ML Systems Meetup</h2>
+                <div class="flex flex-col gap-1 text-body-md text-light-on-surface-variant">
+                  <p class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-outline" aria-hidden="true">calendar_today</span>
+                    <span data-design-text-token="body-md">Apr 22, 2025</span>
+                  </p>
+                  <p class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-outline" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="body-md">CS Auditorium B</span>
+                  </p>
+                </div>
+              </div>
+              <footer class="pt-xs">
+                <a href="../event-details/EventDetails.html" class="w-full inline-flex items-center justify-center gap-xs px-sm py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:bg-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">View Details →</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 5: Autonomous Drone Demo -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Robotics" data-title="Autonomous Drone Demo" class="event-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col justify-between hover:border-light-primary-container transition-colors duration-state-change ease-state-change">
+            <div class="h-44 bg-light-primary-soft overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPEPi1VrRQm8EFWbIySzMILlDW_dmVKETk5cREj0OPqrouOgHcTEy4soOTLTbzndcaLBQp9hQtP7buxNrJvnfk4BxJwX763IYGMomYmZHBeYW4Dp2lo3jxOLP1QGAzj_nJmXlK6QT7cdJZhY2VyHDVmAoxf3ecc5RhZyULAxm0mMFazU-_pXyyo45gRszT9gXO1UYAyo6WSYs76LTI0Oguha43VOuMXwY_YkZDkdTV6d4flU-tzC69Py4t" alt="Quadcopter drone hovering in a university atrium" class="w-full h-full object-cover">
+            </div>
+            <div class="p-md flex flex-col gap-sm flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between gap-xs">
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary-soft text-light-on-primary-soft font-body text-label-md">
+                    <span data-design-text-token="label-md">Robotics</span>
+                  </span>
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md tabular-nums">
+                    <span data-design-text-token="label-md">11 seats left</span>
+                  </span>
+                </div>
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Autonomous Drone Demo</h2>
+                <div class="flex flex-col gap-1 text-body-md text-light-on-surface-variant">
+                  <p class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-outline" aria-hidden="true">calendar_today</span>
+                    <span data-design-text-token="body-md">Apr 25, 2025</span>
+                  </p>
+                  <p class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-outline" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="body-md">North Quad Atrium</span>
+                  </p>
+                </div>
+              </div>
+              <footer class="pt-xs">
+                <a href="../event-details/EventDetails.html" class="w-full inline-flex items-center justify-center gap-xs px-sm py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:bg-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">View Details →</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 6: Linux & Git Installfest -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="Open Source" data-title="Linux &amp; Git Installfest" class="event-card h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm flex flex-col justify-between hover:border-light-primary-container transition-colors duration-state-change ease-state-change">
+            <div class="h-44 bg-light-primary-soft overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHhJhUzn6DpjJsr6uKiyBBVRj0GGGbKLt5khfPl9T5kizXcmkO1iUegJFxmB26n6i5DZ0BIWOcJeZAMNnSRqOjQOh3CHQBD1pqRn5cYGcPnpq00IFC4RvsWcv0aqEIcBKcXCQWbnTTLjkPPIr8zYamUcGODJ0CjNM0X8M6h4FoxwJNLWZHQYHC1fA-GhXwBcxmL8d6-H2vh3j_MMWf8aeXH6KiGZ2RTupFfuxD5b8LZsy8m4kLhoKx_gM" alt="Open source software packages and laptops" class="w-full h-full object-cover">
+            </div>
+            <div class="p-md flex flex-col gap-sm flex-1 justify-between">
+              <div class="flex flex-col gap-xs">
+                <div class="flex items-center justify-between gap-xs">
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary-soft text-light-on-primary-soft font-body text-label-md">
+                    <span data-design-text-token="label-md">Open Source</span>
+                  </span>
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md tabular-nums">
+                    <span data-design-text-token="label-md">18 seats left</span>
+                  </span>
+                </div>
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Linux &amp; Git Installfest</h2>
+                <div class="flex flex-col gap-1 text-body-md text-light-on-surface-variant">
+                  <p class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-outline" aria-hidden="true">calendar_today</span>
+                    <span data-design-text-token="body-md">Apr 28, 2025</span>
+                  </p>
+                  <p class="flex items-center gap-xs">
+                    <span class="material-symbols-outlined text-title-md text-light-outline" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="body-md">Library Media Lab</span>
+                  </p>
+                </div>
+              </div>
+              <footer class="pt-xs">
+                <a href="../event-details/EventDetails.html" class="w-full inline-flex items-center justify-center gap-xs px-sm py-2.5 rounded bg-light-primary-container text-light-on-primary-container font-body text-label-lg hover:bg-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">View Details →</span>
+                </a>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const chips = document.querySelectorAll('.filter-chip');
+      const cards = document.querySelectorAll('.event-card');
+      const searchInput = document.getElementById('event-search');
+      let activeCategory = 'All';
+
+      function applyFilters() {
+        const query = (searchInput.value || '').trim().toLowerCase();
+        cards.forEach((card) => {
+          const cat = card.getAttribute('data-category');
+          const title = (card.getAttribute('data-title') || '').toLowerCase();
+          const matchesCat = activeCategory === 'All' || cat === activeCategory;
+          const matchesQuery = !query || title.includes(query) || cat.toLowerCase().includes(query);
+          card.classList.toggle('hidden', !(matchesCat && matchesQuery));
+        });
+      }
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeCategory = chip.getAttribute('data-category');
+          chips.forEach((c) => {
+            const isSelected = c === chip;
+            c.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+            c.classList.toggle('bg-light-primary-container', isSelected);
+            c.classList.toggle('text-light-on-primary-container', isSelected);
+            c.classList.toggle('bg-light-surface-container-lowest', !isSelected);
+            c.classList.toggle('border', !isSelected);
+            c.classList.toggle('border-light-outline-variant', !isSelected);
+            c.classList.toggle('text-light-on-surface-variant', !isSelected);
+          });
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+    })();
+  </script>
+
+
+</body></html>
